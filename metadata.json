@@ -1,0 +1,6 @@
+{
+  "name": "Hero's Path: Grammar & Pronunciation",
+  "description": "An interactive, gamified mobile learning platform for Syrian 9th-grade students to master Brevet English grammar, phonetic pronunciation, and curriculum vocabulary.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
